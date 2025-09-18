@@ -169,7 +169,6 @@ footer {
   margin-top:40px;
 }
 
-/* Dark Mode */
 body.dark-mode {
   background:#121212;
   color:#f1f1f1;
@@ -203,7 +202,6 @@ nav a.dark-mode:hover, nav a.dark-mode.active {
   color:#121212;
 }
 
-/* Profile Socials */
 .profile-card .socials {
   display: flex;
   justify-content: center;
@@ -220,7 +218,6 @@ nav a.dark-mode:hover, nav a.dark-mode.active {
   color: #4db5ff;
 }
 
-/* Theme Toggle Button Fixed */
 #theme-toggle {
   position: fixed;
   top: 20px;
