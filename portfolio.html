@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Mark Teo Austria</title>
+  <meta name="description" content="Mark Teo Austria — Cybersecurity Developer Portfolio" />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1>Mark Teo Austria</h1>
+    <p>Cybersecurity Developer • Designer • Creator</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <button id="theme-toggle">🌙</button>
+
+  <section class="hero">
+    <div class="profile-container">
+      <img src="profpic1.jpg" alt="Profile Picture" class="profile-pic default">
+      <img src="profpic2.jpg" alt="Profile Picture Hover" class="profile-pic hover">
+    </div>
+    
+    <div class="socials">
+      <a href="https://www.facebook.com/teo.austria.2025/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://github.com/Matss15" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <h2>Hello! I’m Mark Teo 😎</h2>
+    <p>
+      Cybersecurity Dev & IT.  
+      Secure muna bago cool 😎. Gusto ko pumaldo at manghack ng bangko 😇.
+    </p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate IT professional specializing in <strong>Cybersecurity</strong> and <strong>Web Development</strong>. 
+      I have hands-on experience in protecting systems, networks, and applications from cyber threats, while also designing 
+      and building responsive, user-friendly websites and applications.  
+    </p>
+    <p>
+      My skills include <strong>penetration testing, vulnerability assessment, network security, cloud security, and secure coding</strong>. 
+      I am also proficient in <strong>HTML, CSS, JavaScript, Python, and database management</strong>, combining both IT security knowledge and development expertise 
+      to deliver secure and efficient digital solutions.
+    </p>
+    <p>
+      I enjoy solving complex problems, staying up-to-date with emerging technologies, and creating solutions that are not only functional 
+      but also secure and reliable.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <img src="login.png" alt="Project 1 Logo">
+        <h3>Secure Login System</h3>
+        <p>
+          Built a secure login system with <strong>two-factor authentication</strong> and password encryption.  
+          Perfect for small businesses wanting to protect sensitive data.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="scannner.png" alt="Project 2 Logo">
+        <h3>Website Vulnerability Scanner</h3>
+        <p>
+          Developed a tool to scan websites for <strong>common vulnerabilities</strong> and generate security reports.  
+          Helps developers fix potential risks before hackers find them.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="portfolio.png" alt="Project 3 Logo">
+        <h3>Portfolio Dashboard</h3>
+        <p>
+          Created a responsive personal portfolio dashboard using <strong>HTML, CSS, JS</strong> to showcase projects, skills, and certifications.  
+          Designed with usability and style in mind.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <img src="netcert.png" alt="Certification 1">
+        <h3>Fundamentals of Networking</h3>
+        <p>Issued by BatState University • 2024</p>
+        <p>Learned networking basics, TCP/IP, LAN/WAN setups, and network troubleshooting.</p>
+      </div>
+
+      <div class="cert-card">
+        <img src="cybercert.png" alt="Certification 2">
+        <h3>Introduction to Cybersecurity</h3>
+        <p>Issued by Cisco Networking Academy • 2024</p>
+        <p>Gained knowledge on ethical hacking, threat detection, and basic security protocols.</p>
+      </div>
+
+      <div class="cert-card">
+        <img src="webcert.jpg" alt="Certification 3">
+        <h3>Web Development Basics</h3>
+        <p>Issued by freeCodeCamp / Online • 2024</p>
+        <p>Built responsive websites using HTML, CSS, and basic JavaScript projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <label>Name</label><br>
+      <input type="text" name="name" required><br>
+      <label>Email</label><br>
+      <input type="email" name="email" required><br>
+      <label>Message</label><br>
+      <textarea name="message" rows="5" required></textarea><br>
+      <button type="submit">Send</button>
+    </form>
+    <div id="formMsg"></div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Mark Teo Austria — Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
